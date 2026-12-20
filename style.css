@@ -8,15 +8,15 @@
 
 body {
     font-family: Arial, sans-serif;
-    background: #f4f7fb;
-    color: #263247;
+    background: #101820;
+    color: #E8EEF7;
     line-height: 1.7;
 }
 
 /* Navigation */
 header {
-    background: #14213d;
-    color: white;
+    background: #101820;
+    color: #E8EEF7;
     padding: 20px 8%;
     display: flex;
     justify-content: space-between;
@@ -42,10 +42,10 @@ nav a:hover {
 
 /* Home */
 .hero {
-    background: linear-gradient(135deg, #14213d, #245b83);
+    background: linear-gradient(135deg, #101820, #142B4A);
     color: white;
     text-align: center;
-    padding: 120px 20px;
+    padding: 100px 20px;
 }
 
 .welcome {
@@ -87,11 +87,12 @@ nav a:hover {
 }
 
 .card {
-    background: white;
-    padding: 30px;
-    margin-bottom: 35px;
-    border-radius: 12px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+    background: #1C2938;
+    color: #E8EEF7;
+    padding: 25px;
+    margin-bottom: 18px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.25);
 }
 
 .card h3 {
@@ -101,8 +102,8 @@ nav a:hover {
 
 /* Footer */
 footer {
-    background: #14213d;
-    color: white;
+    background:  #101820;
+    color: #E8EEF7;
     text-align: center;
     padding: 30px;
 }
@@ -543,4 +544,214 @@ footer {
     .reflection-box {
         padding: 18px;
     }
+}
+/* Section Heading - Blue Theme */
+section h2 {
+    color: #61A5FA;
+}
+/* Dark Theme - Cards */
+.card,
+.future-card,
+.evidence-card,
+.hobby-row,
+.selected-career-box {
+    background: #1C2938;
+    color: #E8EEF7;
+    border: 1px solid #263D57;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+}
+
+/* Card Headings */
+.card h3,
+.future-card h3,
+.evidence-card h3,
+.hobby-text h3,
+.selected-career-box h3 {
+    color: #61A5FA;
+}
+
+/* Card Paragraphs */
+.card p,
+.future-card p,
+.evidence-card p,
+.hobby-text p,
+.selected-career-box p {
+    color: #D1DCEB;
+}
+/* Navigation */
+nav a {
+    color: #E8EEF7;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #61A5FA;
+}
+/* Buttons */
+.hero a {
+    background: #246BCE;
+    color: white;
+    transition: 0.3s;
+}
+
+.hero a:hover {
+    background: #61A5FA;
+    color: #101820;
+}
+/* Dark Theme Tables */
+.skills-table,
+.plan-table {
+    background: #1C2938;
+    color: #E8EEF7;
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.skills-table th,
+.plan-table th {
+    background: #142B4A;
+    color: #FFFFFF;
+    padding: 14px;
+}
+
+.skills-table td,
+.plan-table td {
+    color: #D1DCEB;
+    padding: 14px;
+    border: 1px solid #34465C;
+}
+
+.skills-table tr:hover,
+.plan-table tr:hover {
+    background: #263D57;
+}
+/* General Text */
+section p,
+section li {
+    color: #D1DCEB;
+}
+
+section h2 {
+    color: #61A5FA;
+}
+
+/* =================================
+   FINAL CARBON BLACK & BLUE THEME
+================================= */
+
+/* Main Background */
+body {
+    background: #101820;
+    color: #E8EEF7;
+}
+
+/* All Section Headings */
+.content h2,
+section h2 {
+    color: #61A5FA;
+}
+
+/* All Content Cards */
+.card,
+.progression-card,
+.hobby-row,
+.selected-career-box,
+.gap-box,
+.reflection-box,
+.future-card,
+.evidence-card,
+.references-list {
+    background: #1C2938;
+    color: #E8EEF7;
+    border: 1px solid #263D57;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+}
+
+/* Card Titles */
+.card h3,
+.card h4,
+.progression-card h4,
+.hobby-text h3,
+.selected-career-box h3,
+.selected-career-box h4,
+.gap-box h3,
+.future-card h3,
+.future-card h4,
+.evidence-card h4 {
+    color: #61A5FA;
+}
+
+/* All Paragraphs and Lists */
+.card p,
+.card li,
+.progression-card p,
+.hobby-text p,
+.academic-text p,
+.selected-career-box p,
+.selected-career-box li,
+.gap-box p,
+.reflection-box p,
+.future-card p,
+.future-card li,
+.evidence-card p,
+.references-list p {
+    color: #D1DCEB;
+}
+
+/* Tables */
+.skills-table,
+.plan-table {
+    background: #1C2938;
+    color: #E8EEF7;
+}
+
+.skills-table th,
+.plan-table th {
+    background: #142B4A;
+    color: #FFFFFF;
+}
+
+.skills-table td,
+.plan-table td {
+    background: #1C2938;
+    color: #D1DCEB;
+    border: 1px solid #34465C;
+}
+
+.skills-table tr:nth-child(even),
+.plan-table tr:nth-child(even) {
+    background: #223449;
+}
+
+/* Navigation */
+nav a {
+    color: #E8EEF7;
+}
+
+nav a:hover {
+    color: #61A5FA;
+}
+
+/* Buttons */
+.btn,
+.hero a {
+    background: #246BCE;
+    color: #FFFFFF;
+}
+
+.btn:hover,
+.hero a:hover {
+    background: #61A5FA;
+    color: #101820;
+}
+
+/* Career Level */
+.career-level {
+    background: #246BCE;
+    color: #FFFFFF;
+}
+
+/* Profile Image Border */
+.profile-image img {
+    border-color: #246BCE;
 }
